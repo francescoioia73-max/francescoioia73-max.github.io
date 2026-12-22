@@ -399,8 +399,8 @@
 
         <!-- STEP 2 -->
         <section class="step" data-step="2" aria-labelledby="s2-title">
-          <h3 id="s2-title">Carica la bolletta</h3>
-          <p class="hint">Scatta una foto alla prima pagina oppure carica il PDF che ti arriva via email. Puoi aggiungere più pagine.</p>
+          <h3 id="s2-title">Prepara la foto della bolletta</h3>
+          <p class="hint">Scatta una foto alla prima pagina oppure scegli il PDF che ti arriva via email. <strong>La foto non parte da questa pagina:</strong> all'ultimo passaggio la alleghi tu su WhatsApp.</p>
           <p class="step-error" data-error role="alert"></p>
           <div class="dropzone" id="dropzone">
             <svg width="44" height="44" viewBox="0 0 24 24" fill="none" aria-hidden="true" style="margin:0 auto;color:var(--brand)"><rect x="3" y="6" width="18" height="14" rx="3" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="13" r="3.4" stroke="currentColor" stroke-width="2"/><path d="M8.5 6 10 3.8h4L15.5 6" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>
@@ -467,7 +467,7 @@
         <!-- STEP 4 -->
         <section class="step" data-step="4" aria-labelledby="s4-title">
           <h3 id="s4-title">Tutto pronto: ecco il riepilogo</h3>
-          <p class="hint">Controlla i dati, poi invia con WhatsApp. Si apre la chat con Francesco con il messaggio già scritto: <strong>allega la foto della bolletta e premi Invia</strong>.</p>
+          <p class="hint">Controlla i dati. Poi tocca il pulsante verde: si apre WhatsApp col messaggio già scritto. <strong>Prima di premere Invia, tocca la graffetta 📎, scegli la foto della bolletta e allegala.</strong> Senza la foto, Francesco non può fare il check.</p>
           <div class="summary">
             <dl id="summaryList"></dl>
           </div>
@@ -514,7 +514,7 @@
 
           <a class="btn btn-wa" id="waBtn" href="#" target="_blank" rel="noopener">
             <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.3-.5 0-1 .3-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .6l-.4.6-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.4 1.8 2.2 1.2 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1l1-1.2c.2-.3.4-.2.7-.1l2.1 1c.3.2.5.3.6.4 0 .1 0 .7-.2 1.2Z"/></svg>
-            Invia a Francesco su WhatsApp
+            Apri WhatsApp e allega la foto 📎
           </a>
           <a class="btn btn-mail" id="mailBtn" href="#">Oppure invia tutto via email</a>
           <p class="final-note">Il check è gratuito e senza impegno: se conviene cambiare te lo dice Francesco con i conti alla mano, altrimenti resti col tuo fornitore.</p>
@@ -869,7 +869,7 @@
           var lines = [];
           lines.push("Ciao Francesco, sono " + nome + ".");
           lines.push("Ti scrivo dall'app Felix per il check gratuito della bolletta " + tipo.toLowerCase() + " (" + uso.toLowerCase() + ").");
-          if (files.length) lines.push("Ho la foto della bolletta pronta: te la allego qui in chat.");
+          if (files.length) lines.push("📸 Ora allego qui la foto della bolletta.");
           else lines.push("La foto della bolletta te la mando appena la recupero.");
           if (comune) lines.push("Comune: " + comune + ".");
           if (fornitore) lines.push("Fornitore attuale: " + fornitore + ".");
